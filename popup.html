@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Right Click + Copy Enabler</h1>
+
+    <div class="site-info" id="siteInfo">
+      <span class="site-label">現在のサイト:</span>
+      <span class="site-host" id="siteHost">-</span>
+    </div>
+
+    <div class="toggle-group">
+      <div class="toggle-row global-toggle">
+        <label class="toggle-label" for="globalEnabled">グローバル有効</label>
+        <label class="switch">
+          <input type="checkbox" id="globalEnabled">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <hr class="divider">
+
+      <div id="featureToggles">
+        <div class="toggle-row">
+          <label class="toggle-label" for="rightClick">右クリック解除</label>
+          <label class="switch">
+            <input type="checkbox" id="rightClick">
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="toggle-row">
+          <label class="toggle-label" for="imageExtract">画像抽出</label>
+          <label class="switch">
+            <input type="checkbox" id="imageExtract">
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="toggle-row">
+          <label class="toggle-label" for="textCopy">テキストコピー解除</label>
+          <label class="switch">
+            <input type="checkbox" id="textCopy">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
